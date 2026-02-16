@@ -1,0 +1,21 @@
+#BlueJ class context
+comment0.target=VotingMachineSimulator
+comment1.params=
+comment1.target=VotingMachineSimulator()
+comment2.params=fullName\ actionCommand\ color
+comment2.target=javax.swing.JPanel\ createCandidatePanel(java.lang.String,\ java.lang.String,\ java.awt.Color)
+comment3.params=candidate
+comment3.target=java.lang.String\ getCandidateDescription(java.lang.String)
+comment4.params=name\ bar
+comment4.target=javax.swing.JPanel\ createProgressItem(java.lang.String,\ javax.swing.JProgressBar)
+comment5.params=value\ color
+comment5.target=javax.swing.JProgressBar\ createProgressBar(int,\ java.awt.Color)
+comment6.params=text\ color
+comment6.target=javax.swing.JLabel\ createStatLabel(java.lang.String,\ java.awt.Color)
+comment7.params=
+comment7.target=void\ updateResults()
+comment8.params=
+comment8.target=void\ resetVotes()
+comment9.params=args
+comment9.target=void\ main(java.lang.String[])
+numComments=10
